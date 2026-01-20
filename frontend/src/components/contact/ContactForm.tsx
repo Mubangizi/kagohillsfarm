@@ -186,8 +186,8 @@ export default function ContactForm() {
             <div className="mt-8">
               <AnimatedButton
                 type="submit"
-                disabled={isSubmitting}
-                className={`w-full ${isSubmitting ? 'opacity-50 cursor-not-allowed' : ''}`}
+                // disabled={isSubmitting}
+                className={`w-full ${isSubmitting ? 'cursor-not-allowed' : ''}`}
               >
                 {isSubmitting ? 'Sending...' : 'Send Message'}
               </AnimatedButton>

@@ -15,7 +15,7 @@ import { YvonneTeamImage, AnishaTeamImage, TashiousTeamImage } from "./images";
 // CONTACT INFORMATION
 // ============================================
 export const CURRENT_URL = "https://kagohillfarm.com";
-export const EMAIL = "yvonneatwiine@gmail.com";
+export const EMAIL = "info@kagohillfarm.com";
 export const PHONE = "+256774383575";
 export const PHONE_DETAIL = "+256 774 383 575";
 export const ADDRESS = "Kambuga, Kanungu District, Uganda";
