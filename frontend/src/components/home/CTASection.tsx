@@ -1,4 +1,5 @@
 "use client";
+import { ADDRESS, EMAIL, PHONE_DETAIL } from "@/assets/data";
 import { motion } from "framer-motion";
 import { FiPhone, FiMail, FiMessageCircle } from "react-icons/fi";
 
@@ -61,19 +62,19 @@ export default function CTASection() {
                   icon: FiPhone,
                   title: "Call Us",
                   description: "Speak directly with our team",
-                  action: "+256 774 383 575"
+                  action: PHONE_DETAIL
                 },
                 {
                   icon: FiMail,
                   title: "Email Us", 
                   description: "Get a detailed response",
-                  action: "yvonneatwiine@gmail.com"
+                  action: EMAIL
                 },
                 {
                   icon: FiMessageCircle,
                   title: "Visit Us",
-                  description: "Kambuga, Kanungu District",
-                  action: "Uganda"
+                  description: ADDRESS,
+                  action: ADDRESS
                 }
               ].map((contact, index) => {
                 const IconComponent = contact.icon;
